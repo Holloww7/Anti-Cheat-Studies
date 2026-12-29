@@ -1,8 +1,6 @@
 # Roblox Anti-Cheat Demo
 
-Small, defensive, server-authoritative anti-cheat toolkit for Roblox games, written in pure Luau. The core modules have no Roblox dependencies, so they run and are tested under the standalone [Luau CLI](https://github.com/luau-lang/luau/releases) as well as inside Roblox.
-
-**Design principle:** the client is untrusted input. Client-side detection is telemetry, never enforcement. Every remote call is rate-limited and schema-validated; movement and combat are judged on the server; thresholds emit review events instead of auto-banning.
+Small, defensive, server-authoritative anti-cheat toolkit for Roblox games. The core modules have no Roblox dependencies, so they run and are tested under the standalone [Luau CLI](https://github.com/luau-lang/luau/releases) as well as inside Roblox.
 
 See [`SECURITY.md`](SECURITY.md) for the threat model behind these modules.
 
